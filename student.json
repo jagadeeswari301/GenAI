@@ -1,0 +1,11 @@
+{
+    "rollno":1,
+    "name":"lea",
+    "isPlaced":true,
+    "company":{
+        "name":"tech",
+        "ctc":7.5
+    },
+    "skills":["NodeJS","Express JS","ReactJs","MERN Stack"]
+
+}
